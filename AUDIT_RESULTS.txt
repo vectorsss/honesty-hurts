@@ -1,0 +1,25 @@
+Output of the five audit scripts, run with Python 3.12.7 on 2026-12-05.
+Python 3.10.11 and 3.14.3 give identical output.
+
+$ python3 audit.py
+Propositions 4 and 5 (counterexamples): PASS
+Theorem 1 (two-sided characterization): PASS (50000 samples)
+Theorem 2 (extremal sandwich and interface): PASS (20000 samples)
+Theorem 3 (fixed-audit reduction): PASS (20000 samples)
+Theorem 4 (tree audit): PASS (20000 samples)
+
+$ python3 audit_tree_selection.py
+all trees (n <= 4, fields in {-1,0,+1}): PASS (8250 instances)
+random trees (n <= 7, rational fields): PASS (6000 samples)
+
+$ python3 audit_tree_cutoff.py
+cutoff identity, at-most and at-least forms: PASS (100000 samples)
+
+$ python3 audit_sigma2_small.py
+example 1 (n = 18, formula true), every intervention of size <= 1: PASS
+example 2 (n = 18, formula false), every intervention of size <= 1: PASS
+all 21 one- and two-term formulas, every intervention of size <= 1: PASS
+
+$ python3 audit_sigma2_adversarial.py
+exhaustive k = 2: PASS (30 formulas, 29376 interventions, 429600 equilibrium profiles)
+random k in {2,3,4}: PASS (30 formulas, 1500 interventions, 56780 equilibrium profiles)
