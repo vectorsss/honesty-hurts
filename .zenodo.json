@@ -1,0 +1,25 @@
+{
+  "title": "When More Honesty Hurts: Computational Audits",
+  "upload_type": "software",
+  "description": "<p>Audit scripts for the paper <em>When More Honesty Hurts: Robust Interventions in Public&ndash;Private Opinion Networks</em> (AAAI-27). The scripts test the paper's characterizations, dynamic programs and hardness gadgets on small instances, by exhaustive enumeration and random sampling. They use only the Python standard library.</p>",
+  "creators": [
+    {
+      "name": "Zhao, Chi",
+      "affiliation": "Saint Petersburg State University",
+      "orcid": "0000-0002-1166-7578"
+    },
+    {
+      "name": "Chelnokova, Anastasiia",
+      "affiliation": "Saint Petersburg State University",
+      "orcid": "0009-0003-6208-1467"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "opinion dynamics",
+    "public and private opinions",
+    "network games",
+    "interventions",
+    "computational complexity"
+  ]
+}
